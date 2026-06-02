@@ -2,7 +2,6 @@ package model;
 
 /**
  * Representa um ingrediente do estoque da hamburgueria.
- *
  * Demonstra: encapsulamento, métodos de negócio simples (emAlerta, consumir, repor).
  * Usado pelo Iterator para percorrer o estoque.
  */
@@ -38,27 +37,43 @@ public class Ingrediente {
         this.quantidadeAtual += qtd;
     }
 
-    // ── Getters e Setters ──────────────────────────────────────────
+    // ── Getters e Setters 
 
-    public int getId()                             { return id; }
-    public void setId(int id)                      { this.id = id; }
-
-    public String getNome()                        { return nome; }
-    public void setNome(String nome)               { this.nome = nome; }
-
-    public double getQuantidadeAtual()                      { return quantidadeAtual; }
-    public void setQuantidadeAtual(double quantidadeAtual)  { this.quantidadeAtual = quantidadeAtual; }
-
-    public double getQuantidadeMinima()                      { return quantidadeMinima; }
-    public void setQuantidadeMinima(double quantidadeMinima) { this.quantidadeMinima = quantidadeMinima; }
-
-    public String getUnidadeMedida()                    { return unidadeMedida; }
-    public void setUnidadeMedida(String unidadeMedida)  { this.unidadeMedida = unidadeMedida; }
+    public int getId(){
+        return id; 
+    }
+    public void setId(int id){ 
+        this.id = id; 
+    }
+    public String getNome(){
+        return nome; 
+    }
+    public void setNome(String nome){ 
+        this.nome = nome; 
+    }
+    public double getQuantidadeAtual(){
+        return quantidadeAtual; 
+    }
+    public void setQuantidadeAtual(double quantidadeAtual){ 
+        this.quantidadeAtual = quantidadeAtual; 
+    }
+    public double getQuantidadeMinima(){
+        return quantidadeMinima; 
+    }
+    public void setQuantidadeMinima(double quantidadeMinima){
+        this.quantidadeMinima = quantidadeMinima; 
+    }
+    public String getUnidadeMedida(){ 
+        return unidadeMedida; 
+    }
+   
+    public void setUnidadeMedida(String unidadeMedida){ 
+        this.unidadeMedida = unidadeMedida;
+    }
 
     @Override
     public String toString() {
         return String.format("Ingrediente{id=%d, nome='%s', qtd=%.1f %s, min=%.1f%s}",
-                id, nome, quantidadeAtual, unidadeMedida,
-                quantidadeMinima, emAlerta() ? " [ALERTA]" : "");
+                id, nome, quantidadeAtual, unidadeMedida, quantidadeMinima, emAlerta() ? " ALERTA" : "");
     }
 }

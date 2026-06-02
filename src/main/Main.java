@@ -68,13 +68,10 @@ public class Main {
     private static void menuAcesso() {
         boolean rodando = true;
         while (rodando) {
-            System.out.println("\n================================================");
-            System.out.println("         BEM-VINDO — ACESSO AO SISTEMA");
-            System.out.println("================================================");
+            System.out.println("  ---ACESSO AO SISTEMA---");
             System.out.println("  1 - Cadastrar usuario");
             System.out.println("  2 - Fazer login");
             System.out.println("  0 - Sair");
-            System.out.println("================================================");
 
             int opcao = lerInt("Opcao: ");
             switch (opcao) {
@@ -137,9 +134,7 @@ public class Main {
     private static void menuPrincipal() {
         boolean rodando = true;
         while (rodando) {
-            System.out.println("\n================================================");
             System.out.println("  HAMBURGUERIA DIAMANTINA  |  " + usuarioLogado.getNome());
-            System.out.println("================================================");
             System.out.println("  1 - Cadastrar hamburguer");
             System.out.println("  2 - Cadastrar bebida");
             System.out.println("  3 - Cadastrar sobremesa");
@@ -150,7 +145,6 @@ public class Main {
             System.out.println("  8 - Cadastrar cliente");
             System.out.println("  9 - Listar clientes");
             System.out.println("  0 - Sair / Logout");
-            System.out.println("================================================");
 
             int opcao = lerInt("Opcao: ");
             switch (opcao) {
@@ -459,10 +453,7 @@ public class Main {
     // ══════════════════════════════════════════════════════════════
 
     private static void exibirBanner() {
-        System.out.println("================================================");
-        System.out.println("       HAMBURGUERIA DIAMANTINA — SISTEMA        ");
-        System.out.println("       POO — 5 periodo Sistemas de Informacao   ");
-        System.out.println("================================================");
+        System.out.println("---HAMBURGUERIA DIAMANTINA---");
     }
 
     /** Lê uma String não vazia do console. */

@@ -5,15 +5,14 @@ import java.util.List;
 
 /**
  * Representa um pedido realizado por um cliente.
- *
  * Demonstra:
- *   - contador static de instâncias (requisito Q2-12)
+ *   - contador static de instâncias 
  *   - composição com ItemPedido
  *   - cálculo automático do total
  */
 public class Pedido {
 
-    // Contador static de instâncias criadas (requisito Q2-12)
+    // Contador static de instâncias criadas 
     private static int totalPedidosCriados = 0;
 
     private int           id;
@@ -60,28 +59,50 @@ public class Pedido {
 
     // ── Getters e Setters ──────────────────────────────────────────
 
-    public int getId()                          { return id; }
-    public void setId(int id)                   { this.id = id; }
-
-    public Cliente getCliente()                 { return cliente; }
-    public void setCliente(Cliente cliente)     { this.cliente = cliente; }
-
-    public List<ItemPedido> getItens()          { return itens; }
-    public void setItens(List<ItemPedido> itens){ this.itens = itens; }
-
-    public String getStatus()                   { return status; }
-    public void setStatus(String status)        { this.status = status; }
-
-    public String getFormaPagamento()                       { return formaPagamento; }
-    public void setFormaPagamento(String formaPagamento)    { this.formaPagamento = formaPagamento; }
-
-    public String getData()                     { return data; }
-    public void setData(String data)            { this.data = data; }
-
-    public String getHorario()                  { return horario; }
-    public void setHorario(String horario)      { this.horario = horario; }
-
-    public double getValorTotal()               { return valorTotal; }
+    public int getId(){ 
+        return id; 
+    }
+    public void setId(int id){ 
+        this.id = id; 
+    }
+    public Cliente getCliente(){ 
+        return cliente; 
+    }
+    public void setCliente(Cliente cliente){ 
+        this.cliente = cliente; 
+    }
+    public List<ItemPedido> getItens(){
+        return itens; 
+    }
+    public void setItens(List<ItemPedido> itens){ 
+        this.itens = itens;
+    }
+    public String getStatus(){
+        return status;
+    }
+    public void setStatus(String status){ 
+        this.status = status; 
+    }
+    public String getFormaPagamento(){
+        return formaPagamento; 
+    }
+    public void setFormaPagamento(String formaPagamento){ 
+        this.formaPagamento = formaPagamento; 
+    }
+    public String getData(){ 
+        return data; 
+    }
+    public void setData(String data){ 
+        this.data = data; 
+    }
+    public String getHorario(){ 
+        return horario; 
+    }    
+    public void setHorario(String horario){ 
+        this.horario = horario; 
+    }
+    public double getValorTotal(){ return valorTotal; 
+    }
 
     @Override
     public String toString() {

@@ -2,8 +2,7 @@ package model;
 
 /**
  * Responsável por gerar e exibir o recibo de um pedido.
- 
- *   Gerar e formatar o recibo é outra responsabilidade. Princípio da Responsabilidade Única (SRP).
+ *   Gerar e formatar o recibo é outra responsabilidade. Princípio da Responsabilidade Única .
  */
 public class GeradorRecibo {
 

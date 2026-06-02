@@ -6,19 +6,13 @@ import model.Sobremesa;
 /**
  * FACTORY METHOD — Concrete Creator para sobremesas.
  *
- * Única classe responsável por instanciar Sobremesa.
- * Aplica as regras antes de criar:
- *   - extras[0] = tipo (padrão: "Milk-shake")
- *   - extras[1] = sabor (padrão: "Chocolate")
- *   - preço mínimo de R$ 6,00
  */
 public class SobremesaFactory extends ProdutoFactory {
 
     private static final double PRECO_MINIMO = 6.0;
 
     @Override
-    public Produto criarProduto(int id, String nome, String descricao,
-                                double preco, String... extras) {
+    public Produto criarProduto(int id, String nome, String descricao, double preco, String... extras) {
 
         if (preco < PRECO_MINIMO) {
             preco = PRECO_MINIMO;

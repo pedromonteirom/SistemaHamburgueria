@@ -9,35 +9,29 @@ import java.util.List;
  * Demonstra:
  *   - encapsulamento (campos private)
  *   - método abstrato getCategoria() que cada subclasse implementa
- *   - dois contadores static (requisito Q2-11 do trabalho)
- *
- * ── Por que dois contadores? ──────────────────────────────────────
- *
- * ESTRATÉGIA A — private static + get/set:
- *   Vantagem: encapsulamento total. Nenhum código fora da classe
- *   altera o valor diretamente. Segue o princípio de menor privilégio.
- *   Desvantagem: exige métodos extras (mais linhas de código).
- *
- * ESTRATÉGIA B — protected static:
- *   Vantagem: subclasses e classes do mesmo pacote acessam diretamente,
- *   menos código boilerplate.
- *   Desvantagem: uma subclasse pode alterar o valor por acidente,
- *   quebrando a integridade do contador.
+ *   - dois contadores static 
+
  */
 public abstract class Produto {
 
     // ── Estratégia A: private static + get/set ────────────────────
     private static int totalProdutosA = 0;
 
-    public static int getTotalProdutosA()           { return totalProdutosA; }
-    protected static void setTotalProdutosA(int v)  { totalProdutosA = v;   }
+    public static int getTotalProdutosA(){ 
+        return totalProdutosA; 
+    }
+    protected static void setTotalProdutosA(int v){ 
+        totalProdutosA = v;   
+    }
 
     // ── Estratégia B: protected static ───────────────────────────
     // Acesso direto por subclasses (sem getter); Main acessa via getTotalProdutosB()
     protected static int totalProdutosB = 0;
 
     /** Getter para exibir o contador B no Main (acesso controlado). */
-    public static int getTotalProdutosB() { return totalProdutosB; }
+    public static int getTotalProdutosB(){ 
+        return totalProdutosB; 
+    }
 
     // ── Atributos de instância ────────────────────────────────────
 
@@ -72,20 +66,36 @@ public abstract class Produto {
 
     // ── Getters e Setters ─────────────────────────────────────────
 
-    public int getId()                      { return id; }
-    public void setId(int id)               { this.id = id; }
-
-    public String getNome()                        { return nome; }
-    public void setNome(String nome)               { this.nome = nome; }
-
-    public String getDescricao()                   { return descricao; }
-    public void setDescricao(String descricao)     { this.descricao = descricao; }
-
-    public double getPreco()                { return preco; }
-    public void setPreco(double preco)      { this.preco = preco; }
-
-    public List<Ingrediente> getIngredientes()                  { return ingredientes; }
-    public void setIngredientes(List<Ingrediente> ingredientes) { this.ingredientes = ingredientes; }
+    public int getId(){ 
+        return id;
+    }
+    public void setId(int id){ 
+        this.id = id; 
+    }
+    public String getNome(){ 
+        return nome;
+    }
+    public void setNome(String nome){ 
+        this.nome = nome; 
+    }
+    public String getDescricao(){
+        return descricao; 
+    }
+    public void setDescricao(String descricao){ 
+        this.descricao = descricao; 
+    }
+    public double getPreco(){ 
+        return preco; 
+    }
+    public void setPreco(double preco){ 
+        this.preco = preco; 
+    }
+    public List<Ingrediente> getIngredientes(){ 
+        return ingredientes; 
+    }
+    public void setIngredientes(List<Ingrediente> ingredientes){ 
+        this.ingredientes = ingredientes; 
+    }
 
     @Override
     public String toString() {

@@ -8,17 +8,6 @@ import java.util.NoSuchElementException;
 /**
  * PADRÃO ITERATOR — percorre apenas os ingredientes em alerta de estoque.
  *
- * Variação do IngredienteIterator com filtro embutido:
- * pula automaticamente ingredientes que estão em nível adequado.
- *
- * Isso mostra o real poder do Iterator: quem chama este iterator
- * recebe apenas o que interessa, sem precisar de if dentro do loop.
- *
- * Uso:
- *   Iterator<Ingrediente> it = new IngredienteEmAlertaIterator(lista);
- *   while (it.hasNext()) {
- *       System.out.println("[ALERTA] " + it.next().getNome());
- *   }
  */
 public class IngredienteEmAlertaIterator implements Iterator<Ingrediente> {
 

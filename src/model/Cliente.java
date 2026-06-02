@@ -2,9 +2,7 @@ package model;
 
 /**
  * Representa um cliente da hamburgueria.
- *
- * Cliente NÃO acessa o sistema, portanto
- * não possui login e senha.
+ * Cliente NÃO acessa o sistema, portanto não possui login e senha.
  */
 public class Cliente {
 
@@ -23,7 +21,6 @@ public class Cliente {
         this.idUltimoPedido = -1; // nenhum pedido ainda
     }
 
-    // ===== Getters e Setters =====
 
     public int getId() {
         return id;

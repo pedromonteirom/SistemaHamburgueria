@@ -2,7 +2,6 @@ package model;
 
 /**
  * Produto concreto: sobremesa (milk-shake, sorvete, torta, etc.).
- *
  * Criada exclusivamente pela SobremesaFactory (Factory Method).
  */
 public class Sobremesa extends Produto {
@@ -10,8 +9,7 @@ public class Sobremesa extends Produto {
     private String tipo;   // ex: "Milk-shake", "Sorvete", "Torta"
     private String sabor;
 
-    public Sobremesa(int id, String nome, String descricao,
-                     double preco, String tipo, String sabor) {
+    public Sobremesa(int id, String nome, String descricao,double preco, String tipo, String sabor) {
         super(id, nome, descricao, preco);
         this.tipo  = tipo;
         this.sabor = sabor;
@@ -24,11 +22,18 @@ public class Sobremesa extends Produto {
 
     // ── Getters e Setters ──────────────────────────────────────────
 
-    public String getTipo()             { return tipo; }
-    public void setTipo(String tipo)    { this.tipo = tipo; }
-
-    public String getSabor()            { return sabor; }
-    public void setSabor(String sabor)  { this.sabor = sabor; }
+    public String getTipo(){
+        return tipo; 
+    }
+    public void setTipo(String tipo){
+        this.tipo = tipo; 
+    }
+    public String getSabor(){
+        return sabor; 
+    }
+    public void setSabor(String sabor){ 
+        this.sabor = sabor; 
+    }
 
     @Override
     public String toString() {
